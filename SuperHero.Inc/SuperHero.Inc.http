@@ -1,0 +1,6 @@
+@SuperHero.Inc_HostAddress = http://localhost:5067
+
+GET {{SuperHero.Inc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
